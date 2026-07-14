@@ -1,0 +1,14 @@
+# Environments
+ragenv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Personal notes/PDFs
+*.pdf
+
+# OS/Editor junk
+.DS_Store
+.vscode/
